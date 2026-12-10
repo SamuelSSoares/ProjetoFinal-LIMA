@@ -1,0 +1,235 @@
+/* 1. Configuração de reset (Zera margem, espaçamento, borda) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: solid aqua 1px; */
+}
+
+body {
+    /* background-color: blue; */
+    color: #263138;
+    padding-top: 70px;
+    /* Espaçamento superior */
+
+    font-family: 'montserrat', sans-serif;
+    width: 100%;
+    font-size: 20px;
+}
+
+/* 2. Configurações do MENU - */
+
+.menu {
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    padding: 24px 80px;
+    width: 100vw;
+}
+
+/* Configuração do Menu de Navegação */
+
+#nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    padding: 0;
+}
+
+#nav-menu a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3;
+    /* Transição de uma cor para outra */
+}
+
+#nav-menu a:hover {
+    color: #fc3b21;
+}
+
+/* 3. Configurações do MAIN - Conteúdo Principal */
+#container-principal{
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;  /* esse coisou */
+    margin: 0 auto;
+}
+
+
+
+
+/* Configuraçoes da seção inicio*/
+#inicio {
+    min-height: 100vh;
+    /* Ocupa no minimo 100% da altura da viewport */
+    position: relative;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+/* Adiciona a imagem decorativa como pseudo elemento */
+#inicio::before{
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    width: 100vw;
+    height: 350px;
+
+    background-image: url('../img/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -10;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* Configurações gerais */
+.img-secoes{
+    width: 100%;
+    max-width: 600px;
+}
+
+h1,
+h2{
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+
+.paragrafo{
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.botao{
+    background-color: #ff9a6c;
+    border-radius: 8px; /* arredondar */
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    /* margin: 0 16px 16px 0; */
+    text-decoration: none;
+}
+
+.botao-transparente{
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+    text-underline-offset: 4px;
+}
+
+
+
+
+/* ============================================================================= */
+/* =================================== CLINICA ================================= */
+/* ============================================================================= */
+
+#clinica {
+    min-height: 100vh;
+    /* Ocupa no minimo 100% da altura da viewport */
+    position: relative;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+#farmacia {
+    background-color: #fffd76;
+    height: 100vh;
+    padding: 100px 80px;
+}
+
+#contato {
+    background-color: #77ff79;
+    height: 100vh;
+    padding: 100px 80px;
+}
+
+#duvidas {
+    background-color: #80ffcc;
+    height: 100vh;
+    padding: 100px 80px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================================================================== */
+
+
+/* 4. Configurações do rodapé e Copyright */
+#rodape{
+    background-color: rgba(255, 152, 108, 0.25);
+
+    padding: 64px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#rodape .links-secoes{
+    font-weight: 600;   
+}
+
+#rodape nav a,
+#rodape p{
+    color: #263138;
+    display: block;
+    margin-top: 16px;
+    font-weight: normal;
+}
+
+#rodape nav{
+   list-style: none; 
+}
+
+
+#rodape p a{
+    color: #fe503a;
+    text-decoration: none;
+}
+
+/* configurações do copyright */
+#copyright {
+    background-color: #263138;
+    color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#copyright a{
+    color: #ff9b6c;
+    text-decoration: none;
+    padding-right: 0 10px;
+}
