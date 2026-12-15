@@ -12,7 +12,7 @@ body {
     padding-top: 70px;
     /* Espaçamento superior */
 
-    font-family: 'montserrat', sans-serif;
+    font-family: 'Montserrat', sans-serif;
     width: 100%;
     font-size: 20px;
 }
@@ -129,6 +129,7 @@ h2 {
     margin-bottom: 16px;
     /* margin: 0 16px 16px 0; */
     text-decoration: none;
+    cursor: pointer;
 }
 
 .botao-transparente {
@@ -152,7 +153,7 @@ h2 {
 
     display: flex;
     align-items: center;
-    gap: px;
+    gap: 32px;
 }
 
 
@@ -163,7 +164,7 @@ h2 {
 
 
 #clinica ul {
-    margin: -30px 0px 50px 25px;
+    margin: -30px 0px 50px 28px;
 }
 
 #clinica li {
@@ -212,7 +213,7 @@ h2 {
 
 #farmacia .img-secoes {
     display: block;
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 
 
@@ -290,7 +291,7 @@ input {
 
 #contato textarea {
     font-size: 20px;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
     padding-left: 10px;
     padding-right: 65px;
     padding-top: 10px;
@@ -330,6 +331,13 @@ input {
 #duvida > div{
     flex: 1;
     width: 100%;
+
+
+
+
+
+
+
 }
 
 .duvida{
@@ -341,12 +349,12 @@ input {
 /* Remove a seta padrão do navegador */
 .caixa-pergunta{
     list-style: none;
-
+    width: 80vh;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     gap: 16px;
-    border: 1px solid #ff9b6c;
+    border: 2px solid #ff9b6c;
     border-radius: 8px;
     padding: 24px;
 
@@ -374,12 +382,13 @@ input {
 
 /* confuguração caixa de resposta */
 .duvida .resposta{
-    border-right: 1px solid #ff9a6c;
-    border-bottom: 1px solid #ff9a6c;
-    border-left: 1px solid #ff9a6c;
+    border-right: 2px solid #ff9a6c;
+    border-bottom: 2px solid #ff9a6c;
+    border-left: 2px solid #ff9a6c;
     border-radius: 0 0 8px 8px;
     margin-top: -6px;
     padding: 24px 16px 16px 16px;
+    width: 80vh;
 }
 
 .duvida .paragrafo{
@@ -387,7 +396,9 @@ input {
     height: auto;
 }
 
-
+.link-transparente{
+    color: #ff9a6c;
+}
 
 /* ========================================================================== */
 
